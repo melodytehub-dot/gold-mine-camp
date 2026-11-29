@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact and directions | Gold Mine Camp</title>
+  <meta name="description" content="Call Gold Mine Camp at 218.780.9975 or 218.290.2117, send a message, or get directions to camp in Orr, Minnesota." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Gold Mine Camp home">
+        <img src="images/logo.png" alt="Gold Mine Camp" width="230" height="40" />
+      </a>
+      <div class="header-nav-zone">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <nav class="main-nav" aria-label="Main">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="cabins.html">Cabins</a>
+        <a class="nav-link" href="activities.html">Activities</a>
+        <a class="nav-link" href="rates.html">Rates</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link active" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="rates.html#estimate">Check rates</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu-inner">
+      <div class="mm-header">
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="Gold Mine Camp" width="230" height="40" /></a>
+        <button class="mm-close" type="button" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav class="mm-nav" aria-label="Mobile">
+        <a class="mm-link" href="index.html">Home</a>
+        <a class="mm-link" href="cabins.html">Cabins</a>
+        <a class="mm-link" href="activities.html">Activities</a>
+        <a class="mm-link" href="rates.html">Rates</a>
+        <a class="mm-link" href="about.html">About</a>
+        <a class="mm-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="mm-footer">
+        <a class="btn btn-primary block" href="rates.html#estimate">Check rates</a>
+        <a class="btn btn-outline block" href="tel:+12187809975">Call 218.780.9975</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('images/bass.jpg');"></div>
+      <div class="container">
+        <h1>Contact <em>Gold Mine Camp</em></h1>
+        <p>Call Christine or Leif, send a message, or find directions to camp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <form class="contact-form-card" id="contact-form" novalidate>
+          <h2 style="font-size:24px;margin:0 0 6px;">Send a message</h2>
+          <p class="form-hint" style="margin-bottom:22px;">Your email app opens with the message ready to send.</p>
+          <div class="form-group">
+            <label for="c-topic">What is this about?</label>
+            <select id="c-topic" name="topic">
+              <option value="general">General question</option>
+              <option value="booking">Booking or dates</option>
+              <option value="fishing">Fishing</option>
+              <option value="bear">Bear hunting</option>
+              <option value="birds">Bird hunting</option>
+              <option value="atv">ATV trails</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="c-name">Name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="c-phone">Phone (optional)</label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Open email to camp</button>
+          </div>
+          <p class="form-hint" id="contact-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info-cards">
+          <div class="contact-info-card">
+            <h3>Call camp</h3>
+            <p>Christine <a href="tel:+12187809975">218.780.9975</a></p>
+            <p>Leif <a href="tel:+12182902117">218.290.2117</a></p>
+          </div>
+          <div class="contact-info-card">
+            <h3>Address</h3>
+            <address class="address-block">Gold Mine Camp<br />7036 Gold Mine Rd<br />Orr, MN 55771</address>
+          </div>
+          <div class="contact-info-card directions-list">
+            <div>
+              <h3>From Minneapolis</h3>
+              <ol>
+                <li>Take I-35 to Highway 33 (through Cloquet).</li>
+                <li>Take Highway 33 to Highway 53 North.</li>
+                <li>Exit east on Highway 23 at Orr.</li>
+                <li>Continue east on Highways 23 and 24 for 20.4 miles toward Crane Lake.</li>
+                <li>Turn left on County Road 422 and go 1.8 miles.</li>
+                <li>Turn left at the Gold Mine Camp sign and follow the signs to the end of the road.</li>
+              </ol>
+            </div>
+            <div>
+              <h3>From Duluth</h3>
+              <ol>
+                <li>Take Highway 53 North to Orr.</li>
+                <li>Follow the steps above from the exit east on Highway 23.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="f-brand"><div><strong>Gold Mine Camp</strong><small>Orr, Minnesota &middot; Vermilion River</small></div></div>
+          <p style="font-size:14px;line-height:1.65;color:rgba(255,255,255,0.75);">Housekeeping cabins, fishing, guided bear hunts, grouse and duck hunting, and ATV trails on the 49-mile Vermilion River.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="cabins.html">Cabins</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="rates.html">Rates and estimate</a></li>
+            <li><a href="about.html">About and FAQ</a></li>
+            <li><a href="contact.html">Directions and contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Call camp</h3>
+          <ul>
+            <li>Christine: <a href="tel:+12187809975">218.780.9975</a></li>
+            <li>Leif: <a href="tel:+12182902117">218.290.2117</a></li>
+            <li>7036 Gold Mine Rd, Orr, MN 55771</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Gold Mine Camp</p></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
