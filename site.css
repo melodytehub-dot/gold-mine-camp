@@ -157,3 +157,10 @@ img, video { max-width: 100%; }
 .hero-sub { color: rgba(255,255,255,0.92); font-size: 18px; line-height: 1.6; margin: 0; max-width: 620px; }
 @media (max-width: 720px) { .hero-content { padding: 0 22px 70px; } }
 @media (max-width: 720px) { .header-actions { display: none; } }
+.rate-table { width: 100%; border-collapse: collapse; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.rate-table th, .rate-table td { padding: 18px 22px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+.rate-table thead th { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--dark-muted); }
+.rate-table tbody th { font-weight: 600; }
+.rate-table tbody th small { display: block; font-weight: 400; color: var(--dark-muted); margin-top: 4px; font-size: 14px; line-height: 1.5; }
+.rate-table td.price { font-weight: 700; white-space: nowrap; width: 1%; }
+@media (max-width: 600px) { .rate-table td.price { white-space: normal; } }
